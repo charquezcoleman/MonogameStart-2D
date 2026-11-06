@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DungeonSlime.DesktopGL", "DungeonSlime\DungeonSlime.DesktopGL.csproj", "{74BF6688-4DBA-45B5-A637-673076D39B57}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DungeonSlime.DesktopGL", "DungeonSlime.DesktopGL\DungeonSlime.DesktopGL.csproj", "{74BF6688-4DBA-45B5-A637-673076D39B57}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonogameLibrary", "MonogameLibrary\MonogameLibrary.csproj", "{12F54771-1685-4141-A139-7AF76ACEA186}"
 EndProject
